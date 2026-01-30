@@ -1,0 +1,26 @@
+/* *{
+margin: 0;
+
+box-sizing: border-box;
+}
+
+body{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.header{
+display: flex;
+justify-content: space-between;
+padding: 15px 40px;
+align-items: center;
+background-color: #1b3743;
+color: white;
+} */
+
+/* .nav-list li{
+display: inline-block;
+margin-left: 30px;
+} */
+
+
+

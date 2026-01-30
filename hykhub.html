@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+<div id="demo">
+<h2>xThe XMLHttpRequest objectk</h2>
+<button type="button" onclick="load()">Change Content</button>
+</div>
+<script>
+    function load() { 
+        const a = new XMLHttpRequest();
+        a.onload = function() {
+            document.getElementById("demo").innerHTML = this.responseText;
+        }
+        a.open("GET", "ajax_info.txt");
+        a.send();
+    }
+</script>
+</body>
+</html> 
